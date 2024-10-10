@@ -1,0 +1,1 @@
+Explore a wide variety of [online casino games at Monkey Temple](https://monkeytemple.com/Games/), featuring slot games, fish games, table games, and more. Enjoy popular titles like Milky Way, Mega Spin, and Fire Kirin. Play exciting arcade games or try your luck at the latest slots for a chance to win big! Perfect for casino enthusiasts seeking thrilling gaming experiences.
